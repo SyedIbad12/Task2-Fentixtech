@@ -1,0 +1,182 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f8f8f8;
+    color:#333;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.hero{
+    padding:80px 0;
+}
+
+.hero-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+}
+
+.hero-left{
+    flex:1;
+}
+
+.hero-right{
+    flex:1;
+    text-align:right;
+}
+
+.hero-right img{
+    max-width:100%;
+}
+
+.logo{
+    width:240px;
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:32px;
+    letter-spacing:5px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#777;
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.store-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.store-buttons img{
+    width:170px;
+    cursor:pointer;
+}
+
+.section{
+    padding:80px 0;
+}
+
+.row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:80px;
+}
+
+.reverse{
+    flex-direction:row-reverse;
+}
+
+.image-box,
+.text-box{
+    flex:1;
+}
+
+.image-box img{
+    max-width:100%;
+}
+
+.text-box h2{
+    font-size:42px;
+    letter-spacing:6px;
+    margin-bottom:20px;
+}
+
+.text-box p{
+    font-size:24px;
+    color:#777;
+    line-height:1.6;
+}
+
+.future-icons{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.future-icons img{
+    max-width:500px;
+    width:100%;
+}
+
+footer{
+    text-align:center;
+    padding:80px 20px;
+}
+
+footer h3{
+    font-size:28px;
+    margin-bottom:25px;
+}
+
+.footer-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.footer-buttons img{
+    width:170px;
+}
+
+footer p{
+    color:#666;
+    margin-bottom:30px;
+}
+
+footer a{
+    text-decoration:none;
+    color:#4ea0ff;
+    font-weight:bold;
+}
+
+.footer-logo{
+    width:90px;
+}
+
+@media(max-width:768px){
+
+    .hero-content,
+    .row,
+    .reverse{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-right{
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:24px;
+    }
+
+    .text-box h2{
+        font-size:30px;
+    }
+
+    .text-box p{
+        font-size:18px;
+    }
+
+    .store-buttons,
+    .footer-buttons{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+}
